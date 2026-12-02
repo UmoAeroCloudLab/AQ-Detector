@@ -1,3 +1,13 @@
+"""
+Using robert-hh's BME680 MicroPython driver,
+the bme680.py file from github.com/robert-hh/BME680-Micropython,
+compiled to bme680.mpy with mpy-cross so it fits in the ESP8266's limited RAM.
+On the board it's the 4708-byte bme680.mpy.
+(Using mpremote for connection through terminal.)
+
+30 minute warm up for every use.
+"""
+
 import gc
 gc.collect()
 
